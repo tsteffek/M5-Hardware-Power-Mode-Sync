@@ -1,0 +1,11 @@
+[Unit]
+Description=Sync KDE Power Profiles to Hardware EC
+After=power-profiles-daemon.service
+
+[Service]
+ExecStart=/usr/local/bin/bridge-power-modes.sh
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
